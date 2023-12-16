@@ -57,10 +57,10 @@ Runtime dependencies [1]
 [1] The package names may slightly vary among various Linux flavours
 [2] Some Linux flavours package development libraries separately, while some have them as part of the base package.
 
-git clone https://github.com/tari01/odio-sacd.git
-cd odio-sacd
-mkdir build
-cd build
-cmake ..
-make
-sudo make install
+    git clone https://github.com/tari01/odio-sacd.git
+    cd odio-sacd
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
